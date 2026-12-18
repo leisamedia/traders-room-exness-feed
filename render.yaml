@@ -1,0 +1,24 @@
+# Render Blueprint: free web service for the Traders Room Exness relay.
+# Secrets are left blank on purpose (sync: false): Render asks for them on the Deploy screen.
+services:
+  - type: web
+    name: traders-room-exness-feed
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "20"
+      - key: EXN_API_KEY
+        sync: false
+      - key: EXN_PRIVATE_KEY
+        sync: false
+      - key: EXN_ACCOUNT_ID
+        sync: false
+      - key: EXN_DISCOVERY_BASE_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false

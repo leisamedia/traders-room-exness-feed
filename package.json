@@ -1,0 +1,11 @@
+{
+  "name": "traders-room-exness-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Relays live Exness prices and candles to the Traders Room SA website without exposing the API key.",
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
